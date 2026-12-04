@@ -17,6 +17,9 @@ COPY package.json package-lock.json tsconfig.base.json ./
 COPY apps/api/package.json apps/api/
 COPY apps/web/package.json apps/web/
 COPY tests/package.json tests/
+# Cypress is a devDependency of apps/web; the image only builds static files,
+# so skip downloading its test-runner binary.
+ENV CYPRESS_INSTALL_BINARY=0
 RUN npm ci --workspace apps/web
 COPY apps/web apps/web
 RUN npm run build -w apps/web

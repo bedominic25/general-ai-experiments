@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "id": "p-jacket",
+      "name": "Thermal Trail Jacket",
+      "description": "Insulated running jacket for cold-weather trails.",
+      "category": "outerwear",
+      "priceCents": 12900,
+      "stock": 8,
+      "imageUrl": "/img/jacket.png"
+    },
+    {
+      "id": "p-shoes",
+      "name": "Ridge Runner Shoes",
+      "description": "Grippy trail shoes with a waterproof upper.",
+      "category": "footwear",
+      "priceCents": 9450,
+      "stock": 3,
+      "imageUrl": "/img/shoes.png"
+    },
+    {
+      "id": "p-beanie",
+      "name": "Merino Beanie",
+      "description": "Lightweight merino wool hat.",
+      "category": "accessories",
+      "priceCents": 2500,
+      "stock": 0,
+      "imageUrl": "/img/beanie.png"
+    }
+  ],
+  "categories": ["accessories", "footwear", "outerwear"]
+}

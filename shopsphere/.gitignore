@@ -17,3 +17,7 @@ apps/api/prisma/*.db-shm
 *.tfstate.backup
 .terraform.lock.hcl
 .DS_Store
+
+# Cypress
+apps/web/cypress/screenshots/
+apps/web/cypress/videos/
